@@ -1,0 +1,61 @@
+{
+  "name": "webapp-e2e-tester",
+  "version": "1.1.0",
+  "description": "End-to-end web application testing with Playwright, parallel execution, auto-correction, and comprehensive reporting",
+  "main": "lib/index.js",
+  "bin": {
+    "webapp-e2e-test": "bin/cli.js",
+    "e2e-test": "bin/cli.js",
+    "e2e-generate": "bin/generate.js",
+    "e2e-analyze": "bin/analyze.js"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "lint": "eslint lib/**/*.js bin/**/*.js",
+    "lint:fix": "eslint lib/**/*.js bin/**/*.js --fix"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "testing",
+    "automation",
+    "web-testing",
+    "test-generator",
+    "auto-correction",
+    "parallel-testing",
+    "regression-testing",
+    "ui-testing"
+  ],
+  "author": "Prakash Garg",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prakashgarg91/webapp-e2e-tester.git"
+  },
+  "bugs": {
+    "url": "https://github.com/prakashgarg91/webapp-e2e-tester/issues"
+  },
+  "homepage": "https://github.com/prakashgarg91/webapp-e2e-tester#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "peerDependencies": {
+    "@playwright/test": ">=1.35.0"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.0.0",
+    "fs-extra": "^11.1.1",
+    "ora": "^5.4.1"
+  },
+  "files": [
+    "lib/**/*",
+    "bin/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "eslint": "^8.57.0"
+  }
+}
