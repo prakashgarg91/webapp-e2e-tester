@@ -10,7 +10,8 @@
     "e2e-analyze": "bin/analyze.js"
   },
   "scripts": {
-    "test": "playwright test",
+    "test": "node --test test/cli.test.js",
+    "test:e2e": "playwright test",
     "lint": "eslint lib/**/*.js bin/**/*.js",
     "lint:fix": "eslint lib/**/*.js bin/**/*.js --fix"
   },
